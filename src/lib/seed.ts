@@ -37,7 +37,7 @@ export const seedPets: Pet[] = [
     story:
       'Latte 每天都要巡视小区三圈，确认每一片草都被认真闻过。它喜欢和小朋友击掌，收到打赏会解锁更多跳跳舞。',
     imageUrl:
-      'https://images.unsplash.com/photo-1557973557-ddfa9ee8c7e9?auto=format&fit=crop&w=1200&q=85',
+      'https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1200&q=85',
     tags: ['运动派', '表情包', '社牛'],
     status: 'featured',
     views: 8120,
